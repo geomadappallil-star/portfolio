@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e1017"/>
+      <stop offset="1" stop-color="#151824"/>
+    </linearGradient>
+    <linearGradient id="fig" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2ee0b6"/>
+      <stop offset="0.5" stop-color="#4d9fff"/>
+      <stop offset="1" stop-color="#b57bff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="55%">
+      <stop offset="0" stop-color="#4d9fff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#4d9fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="480" height="480" fill="url(#bg)"/>
+  <rect width="480" height="480" fill="url(#glow)"/>
+  <circle cx="240" cy="188" r="86" fill="url(#fig)" opacity="0.9"/>
+  <path d="M104 420c0-84 61-140 136-140s136 56 136 140z" fill="url(#fig)" opacity="0.9"/>
+  <text x="240" y="452" font-family="system-ui, sans-serif" font-size="19" fill="#9aa1b2" text-anchor="middle">Add /public/profile.jpg</text>
+</svg>
